@@ -158,9 +158,11 @@ totally different content to merge later
 
 Podemos ver algumas novas adições estranhas ao código
 
+```bash
 <<<<<<< HEAD
 =======
 >>>>>>> branch-a-ser-mesclada
+```
 
 Pense nessas novas linhas como "divisores de conflito". A linha `=======` é o "centro" do conflito. Todo o conteúdo entre o centro e a linha `<<<<<<< HEAD` é o conteúdo existente na branch atual para o qual a referência HEAD está apontando (Current change). Como alternativa, todo o conteúdo entre o centro e `>>>>>>> branch-a-ser-mesclada` é o conteúdo presente em nossa branch a ser mesclada (Incoming Change).
 
