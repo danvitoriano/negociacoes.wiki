@@ -1,4 +1,3 @@
-# Contribuindo
 Para contribuir com o projeto open source é muito fácil. Siga os passos seguintes e melhore a nossa aplicação de código compartilhado. 
 
 ## Sobre o projeto
