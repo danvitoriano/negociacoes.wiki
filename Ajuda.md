@@ -1,5 +1,31 @@
 Ajuda sobre tópicos como:
 
+# GitHub
+
+## Fazendo Fork de respositórios remotos
+
+Ao fazer um _fork_, cria-se uma cópia do código fonte do projeto **Negociações** na sua conta. Você pode modificar esta cópia à vontade sem afetar o código fonte original.
+
+Quando quiser integrar suas modificações ao código original, basta fazer um _Pull Request_. Para saber mais sobre este processo, procure por este item na nossa Wiki. No momento, vamos apenas nos concentrar em fazer o _fork_ do repositório.
+
+Para fazer o _fork_, você deve primeiro logar na sua conta do Github e em seguida acessar o repositório de Negociações em http://github.com/danvitoriano/negociacoes. Na página do repositório, clique no botão "**_Fork_**" localizado no canto superior direito da página:
+
+![Botão Fork Github](https://github-images.s3.amazonaws.com/help/bootcamp/Bootcamp-Fork.png)
+
+Na tela que se abrirá, selecione a sua conta do GitHub para iniciar o _fork_ do repositório. A cópia pode levar alguns minutos para completar. Enquanto isso, deverá ser exibida uma imagem semelhante a esta:
+
+![Forkando respositório Github](https://i.imgur.com/oo7Ph9g.png)
+
+Assim que o _fork_ do repositório tiver sido concluído, você será redirecionado automaticamente para a cópia do repositório na sua conta do GtiHub. Você pode confirmar que a cópia foi feita corretamenta verificando o status do repositório no canto superior esquerdo da página. O status conterá a mensagem: "_forked from danvitoriano/negociacoes_".
+
+Pronto! Você já tem a sua própria versão do código fonte de Negociações.
+
+> Fonte: [Univali](https://github.com/UNIVALI-LITE/Portugol-Studio/wiki/Fazendo-um-Fork-do-reposit%C3%B3rio)
+
+
+***
+
+
 # Git
 
 ## Versionamento de código
@@ -28,13 +54,42 @@ Um repositório Git é um armazenamento virtual do seu projeto. Ele permite que 
 
 O comando `git clone` é a maneira mais comum dos usuários obterem um clone de desenvolvimento local de um repositório remoto no Github.
 
-Para clonar o repositório:
+Para clonar o repositório que você forkou no Github, na sua máquina, vá até o terminal de sua preferência e digite o comando:
 
-`git clone https://github.com/danvitoriano/negociacoes`
+`git clone https://github.com/seu-nome-de-usuario/negociacoes`
 
 Para acessar o diretório clonado:
 
 `cd negociacoes`
+
+## Configurando repositórios remotos: git remote
+
+Como você atuará em um repositório clonado, você deverá configurar dois repositórios remotos. Esta é a parte onde você deve prestar mais atenção no processo, pois qualquer erro impedirá que você envie seus arquivos para o repositório correto.
+
+O primeiro repositório remoto é chamado de "_origin_", e já deve estar configurado caso você tenha feito o `clone` do seu _fork_ Github. Informe o comando `git remote -v` e verifique se o repositório remoto `origin` aponta para a sua conta e para seu _fork_:
+
+```bash
+origin	git@github.com:nome-de-usuario/negociacoes.git (fetch)
+origin	git@github.com:nome-de-usuario/negociacoes.git (push)
+```
+
+Agora, você deve configurar um repositório remoto que aponte para o repositório original de onde o projeto foi "forkado". O seu repositório forkado se chama "_origin_", e o repositório de onde ele veio, chamará "_upstream_". Com o repositório `upstream` configurado no Git, é possível sincronizar alterações que fazemos em um _fork_ com o repositório original. Isso também permite sincronizar alterações feitas no repositório original com o _fork_.
+
+Para adicionar o repositório remoto remoto `upstream` digite o comando no terminal:
+
+```bash
+git remote add upstream https://github.com/danvitoriano/negociacoes.git
+```
+
+Agora você tem dois repositórios remotos configurados. Verifique o novo repositório `upstream` especificado para o _fork_:
+
+```bash
+$ git remote -v
+> origem    https://github.com/nome-usuario/negociacoes.git (fetch)
+> origem    https://github.com/nome-usuario/negociacoes.git (push)
+> upstream  https://github.com/danvitoriano/negociacoes.git (fetch)
+> upstream  https://github.com/danvitoriano/negociacoes.git (push)
+```
 
 ## Sincronizando o repositório local com o repositório remoto: git pull
 
@@ -43,6 +98,8 @@ O comando `git pull`  é usado para buscar e fazer download de conteúdo de um r
 ```bash
 git pull origin master
 ```
+
+IMPORTANTE: Para buscar as atualizações que contribuidores publicam no projeto em http://github.com/danvitoriano/negociacoes, você sempre precisa fazer um `git pull upstream master`. As atualizações serão adicionadas na branch do seu _fork_.
 
 ## Exibindo o estado das alterações feitas: git status
 
@@ -180,7 +237,13 @@ Você pode optar por aceitar o código vindo, manter o atual ou mesclar os dois.
 
 Após resolver todos os conflitos, salve os arquivos, e se necessário, salve-os no repositório local e os publique no repositório remoto com a sequência `git add`, `git commit`e `git push`.
 
-# GitHub
+
+
+
+
+
+
+
 
 ## Repositórios compartilhados
 
