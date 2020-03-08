@@ -2,6 +2,8 @@
 
 Documentação, ajuda e links úteis do projeto open source.
 
+Você pode contribuir com a Wiki, sugerindo alterações diretamente na página, ou abrindo uma Issue para que demais contribuidores validem possíveis erros ou aprovem as sugestões de alteração. Este projeto é open source.
+
 ## [Contribuindo](https://github.com/danvitoriano/negociacoes/wiki/Contribuindo)
 
 Informações sobre como contribuir com alterações no projeto, resolução de _Issues_, _Code Review_ e criação de _Pull Requests_.
