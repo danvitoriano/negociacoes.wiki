@@ -3,4 +3,4 @@
 * [Ajuda](https://github.com/danvitoriano/negociacoes/wiki/Ajuda)
     * [Github](https://github.com/danvitoriano/negociacoes/wiki/Github)
     * [Git](https://github.com/danvitoriano/negociacoes/wiki/Git)
-* [Código de Conduta](https://github.com/danvitoriano/negociacoes/wiki/Código-de-Conduat)
+* [Código de Conduta](https://github.com/danvitoriano/negociacoes/wiki/Código-de-Conduta)
