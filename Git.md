@@ -1,4 +1,4 @@
-# Git
+Instruções e ajuda sobre como utilizar a ferramenta de versionamento de código [Git](https://git-scm.com/).
 
 ## Versionamento de código
 
