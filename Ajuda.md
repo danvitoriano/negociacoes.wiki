@@ -1,5 +1,3 @@
-# Ajuda 
-
 Ajuda sobre tópicos como:
 
 ## [GitHub](https://github.com/danvitoriano/negociacoes/wiki/Github)
