@@ -2,11 +2,11 @@
 
 Documentação, ajuda e links úteis do projeto open source.
 
-## Contribuindo
+## [Contribuindo](https://github.com/danvitoriano/negociacoes/wiki/Contribuindo)
 
 Informações sobre como contribuir com alterações no projeto, resolução de _Issues_, _Code Review_ e criação de _Pull Requests_.
 
-## Ajuda
+## [Ajuda](https://github.com/danvitoriano/negociacoes/wiki/Ajuda)
 
 Tópicos sobre utilização de comandos **Git** e repositórios remotos no **Github**.
 
