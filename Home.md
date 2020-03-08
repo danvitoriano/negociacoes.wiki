@@ -9,3 +9,7 @@ Informações sobre como contribuir com alterações no projeto, resolução de 
 ## Ajuda
 
 Tópicos sobre utilização de comandos **Git** e repositórios remotos no **Github**.
+
+## Código de Conduta
+
+Termos, condições e regras de conduta para manutenção de código open source e relação entre contribuidores.
