@@ -1,11 +1,12 @@
+#Ajuda 
+
 Ajuda sobre tópicos como:
 
-# GitHub
+## [GitHub](https://github.com/danvitoriano/negociacoes/wiki/Github)
 
-## Fazendo Fork de respositórios remotos
+- [Fazendo Fork de respositórios remotos](https://github.com/danvitoriano/negociacoes/wiki/Github#fazendo-fork-de-resposit%C3%B3rios-remotos)
 
-
-# Git
+## [Git](https://github.com/danvitoriano/negociacoes/wiki/Git)
 
 - [Versionamento de código](https://github.com/danvitoriano/negociacoes/wiki/Git#versionamento-de-c%C3%B3digo)
 
@@ -33,7 +34,7 @@ Ajuda sobre tópicos como:
 
 - [Colaboração de repositório local para repositório remoto: git push](https://github.com/danvitoriano/negociacoes/wiki/Git#colabora%C3%A7%C3%A3o-de-reposit%C3%B3rio-local-para-reposit%C3%B3rio-remoto-git-push)
 
--[Mesclando uma branch na outra: git merge](https://github.com/danvitoriano/negociacoes/wiki/Git#mesclando-uma-branch-na-outra-git-merge)
+- [Mesclando uma branch na outra: git merge](https://github.com/danvitoriano/negociacoes/wiki/Git#mesclando-uma-branch-na-outra-git-merge)
 
   - [Resolvendo conflitos durante a mesclagem de branches](https://github.com/danvitoriano/negociacoes/wiki/Git#resolvendo-conflitos-durante-a-mesclagem-de-branches)
 
