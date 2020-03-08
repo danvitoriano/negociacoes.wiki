@@ -1,4 +1,4 @@
-# GitHub
+Instruções sobre como utilizar a plataforma de repositórios remotos [Github](http://github.com).
 
 ## Fazendo Fork de respositórios remotos
 
