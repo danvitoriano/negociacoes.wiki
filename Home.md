@@ -8,7 +8,9 @@ Informações sobre como contribuir com alterações no projeto, resolução de 
 
 ## [Ajuda](https://github.com/danvitoriano/negociacoes/wiki/Ajuda)
 
-Tópicos sobre utilização de comandos **Git** e repositórios remotos no **Github**.
+Tópicos sobre utilização de comandos **Git** e repositórios remotos no **Github**:
+* [Git](https://github.com/danvitoriano/negociacoes/wiki/Git)
+* [Github](https://github.com/danvitoriano/negociacoes/wiki/Github)
 
 ## [Código de Conduta](https://github.com/danvitoriano/negociacoes/wiki/Código-de-Conduta)
 
