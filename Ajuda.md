@@ -1,4 +1,4 @@
-#Ajuda 
+# Ajuda 
 
 Ajuda sobre tópicos como:
 
@@ -37,43 +37,3 @@ Ajuda sobre tópicos como:
 - [Mesclando uma branch na outra: git merge](https://github.com/danvitoriano/negociacoes/wiki/Git#mesclando-uma-branch-na-outra-git-merge)
 
   - [Resolvendo conflitos durante a mesclagem de branches](https://github.com/danvitoriano/negociacoes/wiki/Git#resolvendo-conflitos-durante-a-mesclagem-de-branches)
-
-
-***
-
-
-
-
-
-
-
-
-## Repositórios compartilhados
-
-## Como abrir uma Pull Request
-
-## Como abrir uma Issue
-
-## Como adicionar uma página na Wiki
-
-## Como revisar o código alheio (Code Review)
-
-## Como mesclar uma Pull Request
-
-## Como fechar uma Issue
-
-# Kanban
-
-## Metodologias ágeis
-
-## To-do: Trello, Pipefy
-
-# Open Source
-
-## Licenças
-
-# Wiki
-
-## Documentação
-
-## Wikipedia
