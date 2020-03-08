@@ -10,6 +10,6 @@ Informações sobre como contribuir com alterações no projeto, resolução de 
 
 Tópicos sobre utilização de comandos **Git** e repositórios remotos no **Github**.
 
-## Código de Conduta
+## [Código de Conduta](https://github.com/danvitoriano/negociacoes/wiki/Código-de-Conduta)
 
 Termos, condições e regras de conduta para manutenção de código open source e relação entre contribuidores.
