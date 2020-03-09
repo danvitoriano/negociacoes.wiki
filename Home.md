@@ -4,11 +4,13 @@ Documentação, ajuda e links úteis do projeto open source.
 
 Você pode contribuir com a Wiki, sugerindo alterações diretamente na página, ou abrindo uma Issue para que demais contribuidores validem possíveis erros ou aprovem as sugestões de alteração. Este projeto é open source.
 
-## Instruções
-
 ESTE PROJETO VALE 60% DA NOTA FINAL.
+
 DISCIPLINA WEB MODERNA.
+
 MBA FIAP FULL STACK DEVELOPER.
+
+## Instruções
 
 - Cada issue pode ter no máximo 4 pessoas responsáveis
 - As 4 primeiras pessoas que demonstrarem interesse em assumir uma issue, deixando seu comentário, formarão automaticamente um grupo.
