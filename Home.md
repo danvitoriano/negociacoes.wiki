@@ -18,6 +18,7 @@ Você pode contribuir com a Wiki, sugerindo alterações diretamente na página,
 - Atente-se ao prazo de resolução das issues.
 - Não esqueça de acompanhar o andamento do projeto na aba _Projects_. Mova as tarefas de coluna quando necessário e poste feedbacks nos comentários da sua issue.
 - Comentar em uma issue não significa que ela é sua. Antes de começar a codar, aguarde receber a confirmação de que a issue foi realmente atribuída ao seu usuário
+- Ao receber a confirmação de que uma issue foi atribuída a você, não se esqueça de ir até a área do aluno no portal da FIAP e publicar seu **Nome Completo**, **RM** e **número da Issue** assumida. Só assim sua nota poderá ser lançada.
 - A pessoa que apenas assumir a issue e não participar da resolução junto com os demais participantes (caso hajam) poderá ser reportada pelos mesmo usuários através dos comentários, e poderá ter sua nota reavaliada. Portanto, busque logo sua issue, participe e contribua!
 
 Boa sorte!
