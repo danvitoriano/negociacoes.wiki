@@ -6,6 +6,10 @@ Você pode contribuir com a Wiki, sugerindo alterações diretamente na página,
 
 ## Instruções
 
+ESTE PROJETO VALE 60% DA NOTA FINAL.
+DISCIPLINA WEB MODERNA.
+MBA FIAP FULL STACK DEVELOPER.
+
 - Cada issue pode ter no máximo 4 pessoas responsáveis
 - As 4 primeiras pessoas que demonstrarem interesse em assumir uma issue, deixando seu comentário, formarão automaticamente um grupo.
 - Você só pode demonstrar interesse em uma issue
