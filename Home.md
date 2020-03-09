@@ -16,6 +16,7 @@ Você pode contribuir com a Wiki, sugerindo alterações diretamente na página,
 - Este é um projeto para ser resolvido pelo Github. Dúvidas, e sugestões? Poste nos comentários. Evite e-mails privados. Torne qualquer discussão pública para que todos possam contribuir.
 - Sempre acesse o repositório, verifique as notificações, ative as notificações por e-mail e participe das discussões nos comentários na issues
 - Atente-se ao prazo de resolução das issues.
+- Não esqueça de acompanhar o andamento do projeto na aba _Projects_. Mova as tarefas de coluna quando necessário e poste feedbacks nos comentários da sua issue.
 - Comentar em uma issue não significa que ela é sua. Antes de começar a codar, aguarde receber a confirmação de que a issue foi realmente atribuída ao seu usuário
 - A pessoa que apenas assumir a issue e não participar da resolução junto com os demais participantes (caso hajam) poderá ser reportada pelos mesmo usuários através dos comentários, e poderá ter sua nota reavaliada. Portanto, busque logo sua issue, participe e contribua!
 
