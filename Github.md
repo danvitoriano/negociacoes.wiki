@@ -1,6 +1,6 @@
 Instruções sobre como utilizar a plataforma de repositórios remotos [Github](http://github.com).
 
-## Fazendo Fork de respositórios remotos
+## Fazendo Fork de repositórios remotos
 
 Ao fazer um _fork_, cria-se uma cópia do código fonte do projeto **Negociações** na sua conta. Você pode modificar esta cópia à vontade sem afetar o código fonte original.
 
@@ -12,9 +12,9 @@ Para fazer o _fork_, você deve primeiro logar na sua conta do Github e em segui
 
 Na tela que se abrirá, selecione a sua conta do GitHub para iniciar o _fork_ do repositório. A cópia pode levar alguns minutos para completar. Enquanto isso, deverá ser exibida uma imagem semelhante a esta:
 
-![Forkando respositório Github](https://i.imgur.com/oo7Ph9g.png)
+![Forkando repositório Github](https://i.imgur.com/oo7Ph9g.png)
 
-Assim que o _fork_ do repositório tiver sido concluído, você será redirecionado automaticamente para a cópia do repositório na sua conta do GtiHub. Você pode confirmar que a cópia foi feita corretamenta verificando o status do repositório no canto superior esquerdo da página. O status conterá a mensagem: "_forked from danvitoriano/negociacoes_".
+Assim que o _fork_ do repositório tiver sido concluído, você será redirecionado automaticamente para a cópia do repositório na sua conta do GtiHub. Você pode confirmar que a cópia foi feita corretamente verificando o status do repositório no canto superior esquerdo da página. O status conterá a mensagem: "_forked from danvitoriano/negociacoes_".
 
 Pronto! Você já tem a sua própria versão do código fonte de Negociações.
 
